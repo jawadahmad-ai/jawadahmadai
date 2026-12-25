@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jawadahmadai.netlify.app/sitemap.xml
